@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Додати обʼєкт</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="form-container">
+    <h1>Додати обʼєкт</h1>
+
+    <button class="back-btn" onclick="window.location.href='index.html'">
+      ← На головний екран
+    </button>
+
+    <form id="jobForm">
+      <div class="form-grid">
+
+        <div>
+          <input type="text" name="class" placeholder="Розділ (наприклад: Плитка)" required />
+        </div>
+
+        <div class="full">
+          <input type="text" name="address" placeholder="Адреса (головне поле)" required />
+        </div>
+
+        <div>
+          <input type="text" name="contact_name" placeholder="Контакт (прізвище/хто)" />
+        </div>
+
+        <div>
+          <input type="tel" name="phone" placeholder="Телефон" />
+        </div>
+
+        <div class="full">
+          <label>Нотатки</label>
+          <textarea name="notes" placeholder="Що зробити, матеріали, заміри, домовленості..."></textarea>
+        </div>
+
+        <div class="full">
+          <label>Файли (фото/чеки/pdf) — можна кілька</label>
+          <input type="file" name="files" id="files" multiple />
+        </div>
+
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="save-btn">Зберегти</button>
+        <span id="status" style="color:#1b5e20; font-weight:600;"></span>
+      </div>
+    </form>
+  </div>
+  <script src="config.js"></script>
+
+
+  <script src="add_job.js"></script>
+</body>
+</html>

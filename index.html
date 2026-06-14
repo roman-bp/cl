@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>App</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+  <div class="page">
+
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo">◎</div>
+        <div class="brand-text">
+          <div class="brand-title" id="app-title">Картотека</div>
+          <div class="brand-sub">Швидкий доступ до обʼєктів і файлів</div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="search">
+         <input id="searchInput" type="text" placeholder="Пошук розділу..." />
+
+        </div>
+
+        <a class="cta" href="add_job.html">+ Додати</a>
+      </div>
+    </div>
+
+    <div class="section-title">
+      Розділи
+      <span id="countBadge" class="badge">0</span>
+    </div>
+
+    <div id="classes-container" class="container"></div>
+
+  </div>
+
+  <script src="config.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
